@@ -1,111 +1,157 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YTyper - Privacy Policy</title>
+    <title>YTyper - Official Site & Privacy Policy</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap');
         
-        body { font-family: 'Inter', sans-serif; }
-        .arabic { font-family: 'Noto Sans Arabic', sans-serif; direction: rtl; }
+        body {
+            background: radial-gradient(circle at top right, #0a0a0a, #111111);
+            color: white;
+            font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+        .glass:hover {
+            border-color: rgba(16, 185, 129, 0.3);
+            background: rgba(255, 255, 255, 0.04);
+        }
+        .english-text { font-family: 'Inter', sans-serif; direction: ltr; text-align: left; }
+        .arabic-text { font-family: 'Noto Sans Arabic', sans-serif; direction: rtl; text-align: right; }
+        
+        /* تأثير التوهج خلف اللوجو */
+        .logo-glow {
+            box-shadow: 0 0 30px rgba(16, 185, 129, 0.2);
+        }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 leading-relaxed">
+<body class="min-h-screen">
 
-    <!-- Navigation -->
-    <nav class="bg-white shadow-sm sticky top-0 z-50">
-        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-            <span class="text-2xl font-bold text-teal-600">YTyper</span>
-            <div class="space-x-4">
-                <a href="#english" class="text-sm font-semibold hover:text-teal-500">English</a>
-                <a href="#arabic" class="text-sm font-semibold hover:text-teal-500 arabic px-2">العربية</a>
+    <!-- Header / Navigation -->
+    <nav class="sticky top-0 z-50 glass border-b border-white/5 px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-emerald-500 rounded-lg flex items-center justify-center logo-glow">
+                    <span class="text-xl font-bold text-black">Y</span>
+                </div>
+                <span class="text-xl font-black tracking-tighter">YTyper</span>
+            </div>
+            <div class="flex gap-4 text-sm font-bold">
+                <a href="#arabic" class="text-emerald-400 hover:text-emerald-300 transition-colors">العربية</a>
+                <span class="text-white/20">|</span>
+                <a href="#english" class="text-emerald-400 hover:text-emerald-300 transition-colors">English</a>
             </div>
         </div>
     </nav>
 
-    <main class="max-w-5xl mx-auto px-6 py-12 space-y-16">
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        
+        <!-- Welcome Hero Section -->
+        <section class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-black mb-4 text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500">
+                الموقع الرسمي لـ YTyper
+            </h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-sm md:text-base">
+                أداة تنسيق النصوص الذكية لمترجمي المانجا والروايات. دقة هندسية في كل فقاعة.
+            </p>
+        </section>
 
-        <!-- English Version -->
-        <section id="english" class="bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-slate-100">
-            <h1 class="text-3xl font-bold mb-2">Privacy Policy</h1>
-            <p class="text-slate-500 mb-8 italic text-sm">Last updated: January 21, 2026</p>
-
-            <div class="space-y-6">
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">1. Data Collection</h2>
-                    <p><strong>YTyper</strong> is a productivity tool that operates locally on your device. We do not collect, store, or transmit any text you type or paste inside the application to any external servers.</p>
+        <!-- Privacy Policy Sections -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            
+            <!-- Arabic Privacy Policy -->
+            <section id="arabic" class="glass rounded-3xl p-8 arabic-text">
+                <h2 class="text-2xl font-bold text-emerald-400 mb-2">سياسة الخصوصية</h2>
+                <p class="text-gray-500 text-xs italic mb-6">آخر تحديث: 21 يناير 2026</p>
+                
+                <div class="space-y-6 text-gray-300 text-sm leading-relaxed">
+                    <div>
+                        <h3 class="text-white font-bold mb-2">1. جمع البيانات</h3>
+                        <p>تطبيق <strong>YTyper</strong> هو أداة إنتاجية تعمل محلياً على جهازك. نحن لا نقوم بجمع، تخزين، أو إرسال أي نصوص تقوم بكتابتها أو لصقها داخل التطبيق إلى أي خوادم خارجية.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-2">2. المعلومات الشخصية</h3>
+                        <p>لا يتطلب التطبيق إنشاء حساب أو إدخال أي معلومات شخصية للعمل.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-2">3. الأذونات</h3>
+                        <ul class="list-disc mr-6 space-y-1">
+                            <li><strong>الظهور فوق التطبيقات:</strong> لتمكين النافذة العائمة.</li>
+                            <li><strong>التخزين:</strong> لاستيراد ملفات الخطوط الخاصة بك.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-2">4. الإعلانات</h3>
+                        <p>نستخدم Google AdMob لعرض الإعلانات؛ وقد تجمع هذه الخدمة "معرفات إعلانية" مجهولة المصدر لتحسين التجربة.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-2">5. التواصل</h3>
+                        <p>يمكنك التواصل عبر ديسكورد: <span class="text-emerald-400">424429147981479936</span></p>
+                    </div>
                 </div>
+            </section>
 
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">2. Personal Information</h2>
-                    <p>The application does not require any account creation or personal information (name, email, phone number) to function.</p>
+            <!-- English Privacy Policy -->
+            <section id="english" class="glass rounded-3xl p-8 english-text">
+                <h2 class="text-2xl font-bold text-emerald-400 mb-2">Privacy Policy</h2>
+                <p class="text-gray-500 text-xs italic mb-6">Last updated: January 21, 2026</p>
+                
+                <div class="space-y-6 text-gray-300 text-sm leading-relaxed">
+                    <div>
+                        <h3 class="text-white font-bold mb-2">1. Data Collection</h3>
+                        <p><strong>YTyper</strong> is a productivity tool that operates locally. We do not collect, store, or transmit any text you process inside the application to any external servers.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-2">2. Personal Information</h3>
+                        <p>The application does not require any account creation or personal information to function.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-2">3. Permissions</h3>
+                        <ul class="list-disc ml-6 space-y-1">
+                            <li><strong>System Overlay:</strong> To enable the floating window.</li>
+                            <li><strong>Storage:</strong> To allow importing custom font files.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-2">4. Advertising</h3>
+                        <p>We use Google AdMob, which may collect anonymous "advertising IDs" to provide a better ad experience.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold mb-2">5. Contact</h3>
+                        <p>Reach out via Discord: <span class="text-emerald-400">424429147981479936</span></p>
+                    </div>
                 </div>
+            </section>
+        </div>
 
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">3. Permissions</h2>
-                    <p>The app requests the following permissions for functionality only:</p>
-                    <ul class="list-disc ml-6 mt-2 space-y-1">
-                        <li><strong>System Overlay:</strong> To enable the floating window to function over other apps.</li>
-                        <li><strong>Storage:</strong> To allow you to import custom font files from your device.</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">4. Advertising</h2>
-                    <p>The app may use third-party advertising services (e.g., Google AdMob) that may collect anonymous "advertising IDs" to improve the ad experience.</p>
-                </div>
-
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">5. Contact Us</h2>
-                    <p>If you have any questions, feel free to reach out via Discord: <span class="text-teal-600 font-mono underline">424429147981479936</span></p>
+        <!-- Developer Files Section (Important for AdMob) - Moved to Bottom -->
+        <section class="mb-12">
+            <div class="glass rounded-3xl p-8 border-emerald-500/20 bg-emerald-500/5">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="text-center md:text-right">
+                        <h3 class="text-xl font-bold text-emerald-400 mb-2">ملفات المطور (Developer Files)</h3>
+                        <p class="text-sm text-gray-400">هذا الرابط مخصص لأنظمة التحقق من الإعلانات لضمان ملكية التطبيق وموثوقيته.</p>
+                    </div>
+                    <a href="app-ads.txt" class="px-8 py-3 bg-emerald-500 hover:bg-emerald-400 text-black font-bold rounded-xl transition-all shadow-lg shadow-emerald-500/20">
+                        عرض app-ads.txt
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- Arabic Version -->
-        <section id="arabic" class="bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-slate-100 arabic">
-            <h1 class="text-3xl font-bold mb-2">سياسة الخصوصية</h1>
-            <p class="text-slate-500 mb-8 italic text-sm">آخر تحديث: 21 يناير 2026</p>
-
-            <div class="space-y-6 text-lg">
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">1. جمع البيانات</h2>
-                    <p>تطبيق <strong>YTyper</strong> هو أداة إنتاجية تعمل محلياً على جهازك. نحن لا نقوم بجمع، تخزين، أو إرسال أي نصوص تقوم بكتابتها أو لصقها داخل التطبيق إلى أي خوادم خارجية.</p>
-                </div>
-
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">2. المعلومات الشخصية</h2>
-                    <p>لا يتطلب التطبيق إنشاء حساب أو إدخال أي معلومات شخصية (مثل الاسم، البريد الإلكتروني، أو رقم الهاتف) للعمل.</p>
-                </div>
-
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">3. الأذونات</h2>
-                    <p>يطلب التطبيق الأذونات التالية لغرض التشغيل فقط:</p>
-                    <ul class="list-disc mr-6 mt-2 space-y-1">
-                        <li><strong>الظهور فوق التطبيقات (Overlay):</strong> لتمكين النافذة العائمة من العمل أثناء استخدامك لتطبيقات أخرى.</li>
-                        <li><strong>التخزين:</strong> لتمكينك من استيراد ملفات الخطوط الخاصة بك من ذاكرة الجهاز.</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">4. الإعلانات</h2>
-                    <p>قد يستخدم التطبيق خدمات إعلانية من طرف ثالث (مثل Google AdMob) والتي قد تجمع "معرفات إعلانية" مجهولة المصدر لتحسين تجربة الإعلانات.</p>
-                </div>
-
-                <div>
-                    <h2 class="text-xl font-bold mb-2 text-teal-700">5. التواصل معنا</h2>
-                    <p>إذا كان لديك أي استفسار، يمكنك التواصل عبر ديسكورد: <span class="text-teal-600 font-mono underline">424429147981479936</span></p>
-                </div>
-            </div>
-        </section>
-
+        <!-- Footer -->
+        <footer class="mt-20 py-8 border-t border-white/5 text-center text-gray-600 text-xs">
+            <p>&copy; 2026 YTyper App. Developed by OneGuyStudio. All rights reserved.</p>
+        </footer>
     </main>
-
-    <footer class="text-center py-10 text-slate-400 text-sm">
-        <p>&copy; 2026 YTyper App. All rights reserved.</p>
-    </footer>
 
 </body>
 </html>
